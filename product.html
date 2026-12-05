@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ISHCream Signature Jar — Product Details</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="assets/js/tailwind-config.js"></script>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body class="bg-alabaster text-espresso antialiased">
+
+  <div id="site-header"></div>
+
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14">
+    <!-- Breadcrumb -->
+    <nav class="text-xs text-stonewarm flex items-center gap-2 mb-8">
+      <a href="index.html" class="hover:text-espresso">Home</a>
+      <span>/</span>
+      <a href="shop.html" class="hover:text-espresso">Shop</a>
+      <span>/</span>
+      <span id="pdp-breadcrumb" class="text-espresso font-medium">Signature Jar</span>
+    </nav>
+
+    <!-- Main Product Showcase -->
+    <div id="pdp-main" class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+      <!-- Left: Image Gallery -->
+      <div class="lg:col-span-6 space-y-4 lg:sticky lg:top-28">
+        <div class="rounded-[2rem] overflow-hidden bg-sand aspect-[4/4] border border-espresso/10 shadow-soft relative">
+          <img id="pdp-main-img" src="" alt="" class="w-full h-full object-cover transition-all duration-300" />
+          <span id="pdp-badge" class="absolute top-5 left-5 px-4 py-1.5 rounded-full bg-alabaster/90 backdrop-blur text-xs font-bold uppercase tracking-widest text-gold-dark"></span>
+        </div>
+        <div id="pdp-thumbs" class="grid grid-cols-4 gap-3">
+          <!-- Thumbnails -->
+        </div>
+      </div>
+
+      <!-- Right: Purchase Controls & Details -->
+      <div class="lg:col-span-6 space-y-6">
+        <div>
+          <div class="flex items-center gap-2 text-sm mb-2">
+            <span class="text-gold">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+            <span id="pdp-rating" class="font-semibold text-xs"></span>
+          </div>
+          <h1 id="pdp-title" class="font-serif text-4xl sm:text-5xl font-medium leading-tight"></h1>
+          <p id="pdp-subtitle" class="text-stonewarm text-sm sm:text-base mt-1"></p>
+        </div>
+
+        <div class="flex items-baseline gap-3">
+          <span id="pdp-price" class="font-serif text-4xl font-semibold text-espresso"></span>
+          <span id="pdp-compare" class="text-base text-stonewarm line-through"></span>
+          <span id="pdp-save-pill" class="hidden px-3 py-0.5 rounded-full bg-olive/15 text-olive text-xs font-semibold"></span>
+        </div>
+
+        <p id="pdp-desc" class="text-sm sm:text-base text-espresso/85 leading-relaxed"></p>
+
+        <!-- Skin Type Pills -->
+        <div class="flex flex-wrap items-center gap-2">
+          <span class="text-xs uppercase tracking-wider text-stonewarm mr-1">Ideal For:</span>
+          <div id="pdp-skintypes" class="flex flex-wrap gap-1.5"></div>
+        </div>
+
+        <!-- Size Selector -->
+        <div class="pt-2 space-y-2.5">
+          <div class="flex items-center justify-between text-xs">
+            <span class="uppercase tracking-widest font-semibold text-espresso">Select Jar Size</span>
+            <span id="pdp-size-note" class="text-stonewarm"></span>
+          </div>
+          <div id="pdp-sizes" class="grid grid-cols-2 sm:grid-cols-4 gap-2.5"></div>
+        </div>
+
+        <!-- Purchase Frequency -->
+        <div class="space-y-2.5 pt-1">
+          <label class="flex items-center justify-between p-4 rounded-2xl border-2 border-espresso bg-white cursor-pointer" id="freq-one-label">
+            <div class="flex items-center gap-3">
+              <input type="radio" name="purchase-freq" value="once" checked class="accent-espresso w-4 h-4" />
+              <div>
+                <p class="text-sm font-semibold">One-Time Purchase</p>
+                <p class="text-xs text-stonewarm">Ships within 24 hours</p>
+              </div>
+            </div>
+            <span id="freq-once-price" class="text-sm font-bold"></span>
+          </label>
+          <label class="flex items-center justify-between p-4 rounded-2xl border border-espresso/15 bg-sand/50 cursor-pointer hover:border-gold transition" id="freq-sub-label">
+            <div class="flex items-center gap-3">
+              <input type="radio" name="purchase-freq" value="sub" class="accent-espresso w-4 h-4" />
+              <div>
+                <p class="text-sm font-semibold">Auto-Refill Every 60 Days <span class="ml-1 px-2 py-0.5 rounded-full bg-gold/20 text-gold-dark text-[10px] uppercase">Save 10%</span></p>
+                <p class="text-xs text-stonewarm">Pause or cancel anytime &bull; Free refill gift</p>
+              </div>
+            </div>
+            <span id="freq-sub-price" class="text-sm font-bold text-gold-dark"></span>
+          </label>
+        </div>
+
+        <!-- Quantity & Add to Bag -->
+        <div class="flex items-center gap-3 pt-2">
+          <div class="inline-flex items-center border border-espresso/20 rounded-full bg-white h-14 px-2">
+            <button id="pdp-qty-dec" class="w-10 h-10 rounded-full hover:bg-sand text-lg font-medium">&minus;</button>
+            <span id="pdp-qty-val" class="w-10 text-center text-sm font-bold">1</span>
+            <button id="pdp-qty-inc" class="w-10 h-10 rounded-full hover:bg-sand text-lg font-medium">+</button>
+          </div>
+          <button id="pdp-add-btn" class="flex-1 h-14 rounded-full bg-espresso text-alabaster text-sm font-semibold hover:bg-gold transition-colors shadow-luxury">
+            Add to Ritual Bag
+          </button>
+        </div>
+
+        <!-- Guarantees -->
+        <div class="grid grid-cols-3 gap-3 pt-3 border-t border-espresso/10 text-center text-xs text-stonewarm">
+          <div class="p-3 rounded-2xl bg-sand/60">
+            <strong class="block text-espresso mb-0.5">30-Day Guarantee</strong>
+            Love your glow or full refund
+          </div>
+          <div class="p-3 rounded-2xl bg-sand/60">
+            <strong class="block text-espresso mb-0.5">Clean Formula</strong>
+            100% Vegan &amp; Fragrance-Safe
+          </div>
+          <div class="p-3 rounded-2xl bg-sand/60">
+            <strong class="block text-espresso mb-0.5">Free Express</strong>
+            On orders $75+
+          </div>
+        </div>
+
+        <!-- Accordion Details -->
+        <div class="divide-y divide-espresso/10 border-y border-espresso/10 pt-2">
+          <div class="accordion-item open py-4">
+            <button class="accordion-trigger w-full flex items-center justify-between text-left font-serif text-xl font-medium">
+              <span>Key Clinical Benefits</span>
+              <span class="accordion-icon text-gold text-xl">&minus;</span>
+            </button>
+            <div class="accordion-content">
+              <div class="accordion-inner pt-3">
+                <ul id="pdp-benefits" class="space-y-2 text-sm text-stonewarm list-disc pl-5"></ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item py-4">
+            <button class="accordion-trigger w-full flex items-center justify-between text-left font-serif text-xl font-medium">
+              <span>Full Ingredients (INCI)</span>
+              <span class="accordion-icon text-gold text-xl">+</span>
+            </button>
+            <div class="accordion-content">
+              <div class="accordion-inner pt-3 space-y-3">
+                <div id="pdp-actives" class="flex flex-wrap gap-1.5"></div>
+                <p id="pdp-inci" class="text-xs text-stonewarm leading-relaxed"></p>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item py-4">
+            <button class="accordion-trigger w-full flex items-center justify-between text-left font-serif text-xl font-medium">
+              <span>How to Apply</span>
+              <span class="accordion-icon text-gold text-xl">+</span>
+            </button>
+            <div class="accordion-content">
+              <div class="accordion-inner pt-3">
+                <p id="pdp-howto" class="text-sm text-stonewarm leading-relaxed"></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Related Products -->
+    <section class="mt-24 pt-14 border-t border-espresso/10">
+      <div class="flex items-end justify-between mb-8">
+        <div>
+          <span class="text-xs uppercase tracking-[0.25em] text-gold-dark font-semibold">Pair Your Ritual</span>
+          <h2 class="font-serif text-3xl sm:text-4xl font-medium mt-1">Complete the Routine</h2>
+        </div>
+        <a href="shop.html" class="text-sm font-semibold hover:text-gold-dark">View All &rarr;</a>
+      </div>
+      <div id="pdp-related" class="grid grid-cols-1 sm:grid-cols-3 gap-6"></div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const params = new URLSearchParams(window.location.search);
+      const id = params.get('id') || 'ishcream-signature';
+      const product = window.ISH_DATA.products.find((p) => p.id === id) || window.ISH_DATA.products[0];
+
+      document.title = `${product.name} — ISHCream`;
+      document.getElementById('pdp-breadcrumb').textContent = product.name;
+      document.getElementById('pdp-badge').textContent = product.badge;
+      document.getElementById('pdp-rating').textContent = `${product.rating} / 5.0 (${product.reviewCount} Verified Reviews)`;
+      document.getElementById('pdp-title').textContent = product.name;
+      document.getElementById('pdp-subtitle').textContent = product.subtitle;
+      document.getElementById('pdp-desc').textContent = product.shortDesc;
+
+      // Gallery
+      const mainImg = document.getElementById('pdp-main-img');
+      mainImg.src = product.gallery[0] || product.image;
+      mainImg.alt = product.name;
+
+      const thumbs = document.getElementById('pdp-thumbs');
+      thumbs.innerHTML = product.gallery
+        .map(
+          (src, idx) => `
+          <button type="button" data-src="${src}" class="pdp-thumb rounded-2xl overflow-hidden aspect-square bg-sand border-2 ${
+            idx === 0 ? 'border-espresso' : 'border-transparent opacity-75 hover:opacity-100'
+          } transition">
+            <img src="${src}" alt="Gallery view ${idx + 1}" class="w-full h-full object-cover" />
+          </button>
+        `
+        )
+        .join('');
+
+      thumbs.querySelectorAll('.pdp-thumb').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          mainImg.src = btn.dataset.src;
+          thumbs.querySelectorAll('.pdp-thumb').forEach((b) => {
+            b.className = 'pdp-thumb rounded-2xl overflow-hidden aspect-square bg-sand border-2 border-transparent opacity-75 hover:opacity-100 transition';
+          });
+          btn.className = 'pdp-thumb rounded-2xl overflow-hidden aspect-square bg-sand border-2 border-espresso transition';
+        });
+      });
+
+      // Skin types
+      document.getElementById('pdp-skintypes').innerHTML = product.skinTypes
+        .map((st) => `<span class="px-3 py-1 rounded-full bg-sand text-xs font-medium text-espresso">${st}</span>`)
+        .join('');
+
+      // Sizes & Pricing
+      let selectedSize = product.sizes[Math.min(1, product.sizes.length - 1)] || product.sizes[0];
+      let qty = 1;
+      let isSub = false;
+
+      const sizesHost = document.getElementById('pdp-sizes');
+      const priceEl = document.getElementById('pdp-price');
+      const compareEl = document.getElementById('pdp-compare');
+      const savePill = document.getElementById('pdp-save-pill');
+      const sizeNote = document.getElementById('pdp-size-note');
+      const freqOncePrice = document.getElementById('freq-once-price');
+      const freqSubPrice = document.getElementById('freq-sub-price');
+      const addBtn = document.getElementById('pdp-add-btn');
+
+      function refreshPricing() {
+        const base = selectedSize.price;
+        const effective = isSub ? +(base * 0.9).toFixed(2) : base;
+        priceEl.textContent = `$${effective}`;
+        freqOncePrice.textContent = `$${base}`;
+        freqSubPrice.textContent = `$${(base * 0.9).toFixed(2)}`;
+        sizeNote.textContent = selectedSize.note;
+        addBtn.textContent = `Add to Ritual Bag — $${(effective * qty).toFixed(2)}`;
+
+        if (product.compareAtPrice && selectedSize.price === product.price) {
+          compareEl.textContent = `$${product.compareAtPrice}`;
+          savePill.textContent = `Save $${product.compareAtPrice - product.price}`;
+          savePill.classList.remove('hidden');
+        } else {
+          compareEl.textContent = '';
+          savePill.classList.add('hidden');
+        }
+      }
+
+      sizesHost.innerHTML = product.sizes
+        .map(
+          (s) => `
+          <button type="button" data-label="${s.label}" class="pdp-size-btn px-3 py-2.5 rounded-2xl border text-left transition ${
+            s.label === selectedSize.label ? 'border-espresso bg-espresso text-alabaster' : 'border-espresso/15 bg-white hover:border-gold'
+          }">
+            <span class="block text-xs font-bold">${s.label}</span>
+            <span class="block text-[11px] opacity-80">$${s.price}</span>
+          </button>
+        `
+        )
+        .join('');
+
+      sizesHost.querySelectorAll('.pdp-size-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          selectedSize = product.sizes.find((s) => s.label === btn.dataset.label);
+          sizesHost.querySelectorAll('.pdp-size-btn').forEach((b) => {
+            b.className = 'pdp-size-btn px-3 py-2.5 rounded-2xl border text-left transition border-espresso/15 bg-white hover:border-gold';
+          });
+          btn.className = 'pdp-size-btn px-3 py-2.5 rounded-2xl border text-left transition border-espresso bg-espresso text-alabaster';
+          refreshPricing();
+        });
+      });
+
+      document.querySelectorAll('input[name="purchase-freq"]').forEach((radio) => {
+        radio.addEventListener('change', (e) => {
+          isSub = e.target.value === 'sub';
+          document.getElementById('freq-one-label').className = !isSub
+            ? 'flex items-center justify-between p-4 rounded-2xl border-2 border-espresso bg-white cursor-pointer'
+            : 'flex items-center justify-between p-4 rounded-2xl border border-espresso/15 bg-sand/50 cursor-pointer hover:border-gold transition';
+          document.getElementById('freq-sub-label').className = isSub
+            ? 'flex items-center justify-between p-4 rounded-2xl border-2 border-espresso bg-white cursor-pointer'
+            : 'flex items-center justify-between p-4 rounded-2xl border border-espresso/15 bg-sand/50 cursor-pointer hover:border-gold transition';
+          refreshPricing();
+        });
+      });
+
+      document.getElementById('pdp-qty-dec').addEventListener('click', () => {
+        if (qty > 1) {
+          qty--;
+          document.getElementById('pdp-qty-val').textContent = qty;
+          refreshPricing();
+        }
+      });
+      document.getElementById('pdp-qty-inc').addEventListener('click', () => {
+        qty++;
+        document.getElementById('pdp-qty-val').textContent = qty;
+        refreshPricing();
+      });
+
+      addBtn.addEventListener('click', () => {
+        window.ISHCart.addToCart(product.id, selectedSize.label, qty, true);
+      });
+
+      refreshPricing();
+
+      // Accordions content
+      document.getElementById('pdp-benefits').innerHTML = product.benefits.map((b) => `<li>${b}</li>`).join('');
+      document.getElementById('pdp-actives').innerHTML = product.keyActives
+        .map((a) => `<span class="px-3 py-1 rounded-full bg-sand text-xs font-semibold text-gold-dark">${a}</span>`)
+        .join('');
+      document.getElementById('pdp-inci').textContent = product.inci;
+      document.getElementById('pdp-howto').textContent = product.howToUse;
+
+      document.querySelectorAll('.accordion-trigger').forEach((trig) => {
+        trig.addEventListener('click', () => {
+          const item = trig.closest('.accordion-item');
+          const isOpen = item.classList.toggle('open');
+          trig.querySelector('.accordion-icon').textContent = isOpen ? '−' : '+';
+        });
+      });
+
+      // Related products
+      const related = window.ISH_DATA.products.filter((p) => p.id !== product.id).slice(0, 3);
+      document.getElementById('pdp-related').innerHTML = related
+        .map(
+          (r) => `
+          <a href="product.html?id=${r.id}" class="group bg-white rounded-3xl border border-espresso/10 overflow-hidden hover:shadow-luxury transition">
+            <div class="aspect-[4/3] bg-sand overflow-hidden">
+              <img src="${r.image}" alt="${r.name}" class="w-full h-full object-cover product-card-img" />
+            </div>
+            <div class="p-5 flex items-center justify-between gap-2">
+              <div>
+                <h3 class="font-serif text-xl font-semibold group-hover:text-gold-dark transition">${r.name}</h3>
+                <p class="text-xs text-stonewarm">${r.subtitle}</p>
+              </div>
+              <span class="font-bold text-espresso">$${r.price}</span>
+            </div>
+          </a>
+        `
+        )
+        .join('');
+    });
+  </script>
+</body>
+</html>

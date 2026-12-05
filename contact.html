@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Skin Ritual Quiz &amp; Contact — ISHCream</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="assets/js/tailwind-config.js"></script>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body class="bg-alabaster text-espresso antialiased">
+
+  <div id="site-header"></div>
+
+  <main>
+    <!-- Interactive Skin Quiz -->
+    <section id="skin-quiz" class="py-16 sm:py-24 bg-sand/70 border-b border-espresso/10">
+      <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center space-y-3 mb-10">
+          <span class="text-xs uppercase tracking-[0.25em] text-gold-dark font-semibold">60-Second Consultation</span>
+          <h1 class="font-serif text-4xl sm:text-6xl font-medium">Find Your ISHCream Match</h1>
+          <p class="text-stonewarm text-sm sm:text-base max-w-xl mx-auto">
+            Select your skin profile below and our formulation logic will prescribe the exact ISHCream jar for your daily routine.
+          </p>
+        </div>
+
+        <div id="quiz-card" class="bg-white rounded-[2.25rem] border border-espresso/10 shadow-luxury p-7 sm:p-12">
+          <!-- Progress bar -->
+          <div class="flex items-center justify-between text-xs font-semibold text-stonewarm mb-3">
+            <span id="quiz-step-label">Question 1 of 3</span>
+            <span id="quiz-pct-label">33%</span>
+          </div>
+          <div class="w-full h-1.5 bg-sand rounded-full overflow-hidden mb-8">
+            <div id="quiz-progress-bar" class="h-full bg-gold transition-all duration-300" style="width: 33%"></div>
+          </div>
+
+          <div id="quiz-body">
+            <!-- Rendered by JS -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Form & Boutiques -->
+    <section class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+        <!-- Info & Boutiques -->
+        <div class="lg:col-span-5 space-y-8" data-reveal>
+          <div>
+            <span class="text-xs uppercase tracking-[0.25em] text-gold-dark font-semibold">Concierge Care</span>
+            <h2 class="font-serif text-4xl font-medium mt-2">Speak With Our Estheticians</h2>
+            <p class="text-stonewarm text-sm mt-3 leading-relaxed">
+              Have questions about pairing ISHCream with your current retinol, SPF, or sensitive skin routine? Our team responds within 4 business hours.
+            </p>
+          </div>
+
+          <div class="space-y-4">
+            <div class="p-5 rounded-2xl bg-sand/70 border border-espresso/10">
+              <p class="text-xs uppercase tracking-widest text-gold-dark font-semibold">Colombo Flagship Atelier</p>
+              <p class="text-sm font-semibold mt-1">42 Ward Place, Cinnamon Gardens, Colombo 07</p>
+              <p class="text-xs text-stonewarm mt-0.5">Mon – Sun &bull; 10:00 AM – 8:00 PM</p>
+            </div>
+            <div class="p-5 rounded-2xl bg-sand/70 border border-espresso/10">
+              <p class="text-xs uppercase tracking-widest text-gold-dark font-semibold">Direct Support</p>
+              <p class="text-sm font-semibold mt-1">hello@ishcream.com &bull; +94 11 234 5678</p>
+              <p class="text-xs text-stonewarm mt-0.5">Wholesale &amp; Spa Partnerships: studio@ishcream.com</p>
+            </div>
+          </div>
+
+          <!-- FAQ Accordion -->
+          <div class="pt-4">
+            <h3 class="font-serif text-2xl font-medium mb-4">Frequently Asked</h3>
+            <div class="divide-y divide-espresso/10 border-y border-espresso/10">
+              <div class="accordion-item open py-3.5">
+                <button type="button" class="accordion-trigger w-full flex items-center justify-between text-left text-sm font-semibold">
+                  <span>Is ISHCream safe for sensitive or acne-prone skin?</span>
+                  <span class="accordion-icon text-gold text-lg">&minus;</span>
+                </button>
+                <div class="accordion-content">
+                  <div class="accordion-inner pt-2 text-xs text-stonewarm leading-relaxed">
+                    Yes! Every ISHCream formula is non-comedogenic, dermatologist tested, and free from silicones, drying alcohols, and synthetic fragrance.
+                  </div>
+                </div>
+              </div>
+              <div class="accordion-item py-3.5">
+                <button type="button" class="accordion-trigger w-full flex items-center justify-between text-left text-sm font-semibold">
+                  <span>How long does a 50ml jar last?</span>
+                  <span class="accordion-icon text-gold text-lg">+</span>
+                </button>
+                <div class="accordion-content">
+                  <div class="accordion-inner pt-2 text-xs text-stonewarm leading-relaxed">
+                    With twice-daily pearl-sized usage, one 50ml Signature Jar lasts approximately 8 to 10 weeks.
+                  </div>
+                </div>
+              </div>
+              <div class="accordion-item py-3.5">
+                <button type="button" class="accordion-trigger w-full flex items-center justify-between text-left text-sm font-semibold">
+                  <span>Do you offer international shipping?</span>
+                  <span class="accordion-icon text-gold text-lg">+</span>
+                </button>
+                <div class="accordion-content">
+                  <div class="accordion-inner pt-2 text-xs text-stonewarm leading-relaxed">
+                    We ship worldwide with complimentary express delivery on all orders over $75.
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact Form -->
+        <div class="lg:col-span-7" data-reveal data-reveal-delay="100">
+          <form id="contact-form" class="bg-white rounded-[2.25rem] border border-espresso/10 shadow-soft p-8 sm:p-10 space-y-5">
+            <h3 class="font-serif text-3xl font-medium">Send Us a Note</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label class="block text-xs uppercase tracking-wider text-stonewarm font-semibold mb-1.5">Full Name</label>
+                <input type="text" required placeholder="Amaya Perera" class="w-full px-4 py-3 rounded-xl bg-alabaster border border-espresso/15 text-sm focus:outline-none focus:border-gold" />
+              </div>
+              <div>
+                <label class="block text-xs uppercase tracking-wider text-stonewarm font-semibold mb-1.5">Email Address</label>
+                <input type="email" required placeholder="amaya@example.com" class="w-full px-4 py-3 rounded-xl bg-alabaster border border-espresso/15 text-sm focus:outline-none focus:border-gold" />
+              </div>
+            </div>
+            <div>
+              <label class="block text-xs uppercase tracking-wider text-stonewarm font-semibold mb-1.5">Topic</label>
+              <select class="w-full px-4 py-3 rounded-xl bg-alabaster border border-espresso/15 text-sm focus:outline-none focus:border-gold">
+                <option>Routine &amp; Skin Advice</option>
+                <option>Order &amp; Shipping Inquiry</option>
+                <option>Refill Program Question</option>
+                <option>Wholesale / Press</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-xs uppercase tracking-wider text-stonewarm font-semibold mb-1.5">Your Message</label>
+              <textarea rows="5" required placeholder="Tell us about your skin goals or order question..." class="w-full px-4 py-3 rounded-xl bg-alabaster border border-espresso/15 text-sm focus:outline-none focus:border-gold"></textarea>
+            </div>
+            <button type="submit" class="w-full sm:w-auto px-8 py-4 rounded-full bg-espresso text-alabaster text-sm font-semibold hover:bg-gold transition-colors shadow-luxury">
+              Send Message &rarr;
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // Quiz Logic
+      const questions = [
+        {
+          prompt: 'How does your skin feel midday?',
+          options: [
+            { label: 'Tight, flaky, or thirsty for moisture', value: 'dry' },
+            { label: 'Shiny in the T-zone with visible pores', value: 'oily' },
+            { label: 'Balanced, just lacking brightness & bounce', value: 'dull' },
+            { label: 'Easily irritated, red, or reactive', value: 'sensitive' },
+          ],
+        },
+        {
+          prompt: 'What is your #1 skin priority right now?',
+          options: [
+            { label: 'Glass-skin glow & fading dullness', value: 'glow' },
+            { label: 'Overnight firming & smoothing fine lines', value: 'night' },
+            { label: 'Weightless hydration under makeup/SPF', value: 'light' },
+            { label: 'Full 24-hour AM + PM transformation', value: 'trio' },
+          ],
+        },
+        {
+          prompt: 'What texture do you love most?',
+          options: [
+            { label: 'Cloud-whipped velvet cushion', value: 'whipped' },
+            { label: 'Cooling, breathable gel-cream', value: 'gel' },
+            { label: 'Rich cocooning overnight balm', value: 'rich' },
+          ],
+        },
+      ];
+
+      let step = 0;
+      const answers = [];
+      const body = document.getElementById('quiz-body');
+      const stepLabel = document.getElementById('quiz-step-label');
+      const pctLabel = document.getElementById('quiz-pct-label');
+      const bar = document.getElementById('quiz-progress-bar');
+
+      function renderQuiz() {
+        if (step < questions.length) {
+          const q = questions[step];
+          const pct = Math.round(((step + 1) / questions.length) * 100);
+          stepLabel.textContent = `Question ${step + 1} of ${questions.length}`;
+          pctLabel.textContent = `${pct}%`;
+          bar.style.width = `${pct}%`;
+
+          body.innerHTML = `
+            <h2 class="font-serif text-2xl sm:text-3xl font-medium mb-6">${q.prompt}</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+              ${q.options
+                .map(
+                  (opt) => `
+                  <button type="button" data-val="${opt.value}" class="quiz-opt text-left p-5 rounded-2xl border border-espresso/15 bg-alabaster/70 hover:border-gold hover:bg-sand transition font-medium text-sm">
+                    ${opt.label}
+                  </button>
+                `
+                )
+                .join('')}
+            </div>
+          `;
+
+          body.querySelectorAll('.quiz-opt').forEach((btn) => {
+            btn.addEventListener('click', () => {
+              answers[step] = btn.dataset.val;
+              step++;
+              renderQuiz();
+            });
+          });
+        } else {
+          // Determine Recommendation
+          let recId = 'ishcream-signature';
+          if (answers[1] === 'trio') recId = 'ishcream-complete-trio';
+          else if (answers[0] === 'oily' || answers[2] === 'gel' || answers[1] === 'light') recId = 'ishcream-day-veil';
+          else if (answers[1] === 'night' || answers[2] === 'rich') recId = 'ishcream-night-elixir';
+
+          const prod = window.ISH_DATA.products.find((p) => p.id === recId) || window.ISH_DATA.products[0];
+          const defaultSize = prod.sizes[Math.min(1, prod.sizes.length - 1)] || prod.sizes[0];
+          stepLabel.textContent = 'Your Custom Prescription';
+          pctLabel.textContent = '100% Match';
+          bar.style.width = '100%';
+
+          body.innerHTML = `
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-center">
+              <div class="md:col-span-5 rounded-2xl overflow-hidden bg-sand aspect-square">
+                <img src="${prod.image}" alt="${prod.name}" class="w-full h-full object-cover" />
+              </div>
+              <div class="md:col-span-7 space-y-4">
+                <span class="inline-block px-3 py-1 rounded-full bg-gold/20 text-gold-dark text-xs font-bold uppercase tracking-widest">99% Skin Match</span>
+                <h3 class="font-serif text-3xl font-semibold">${prod.name}</h3>
+                <p class="text-sm text-stonewarm leading-relaxed">${prod.shortDesc}</p>
+                <div class="flex flex-wrap gap-3 pt-2">
+                  <button onclick="window.ISHCart.addToCart('${prod.id}', '${defaultSize.label}', 1, true)" class="px-7 py-3.5 rounded-full bg-espresso text-alabaster text-xs font-semibold hover:bg-gold transition">
+                    Add Prescribed Jar — $${defaultSize.price}
+                  </button>
+                  <a href="product.html?id=${prod.id}" class="px-6 py-3.5 rounded-full border border-espresso/20 text-xs font-semibold hover:bg-sand transition">
+                    View Details
+                  </a>
+                  <button id="quiz-restart" class="text-xs text-stonewarm underline ml-auto">Retake Quiz</button>
+                </div>
+              </div>
+            </div>
+          `;
+
+          document.getElementById('quiz-restart')?.addEventListener('click', () => {
+            step = 0;
+            answers.length = 0;
+            renderQuiz();
+          });
+        }
+      }
+
+      renderQuiz();
+
+      // Contact Form
+      document.getElementById('contact-form')?.addEventListener('submit', (e) => {
+        e.preventDefault();
+        e.target.reset();
+        window.ISHCart.showToast('Message received! Our esthetician team will reply shortly.');
+      });
+
+      // FAQ Accordions
+      document.querySelectorAll('.accordion-trigger').forEach((trig) => {
+        trig.addEventListener('click', () => {
+          const item = trig.closest('.accordion-item');
+          const isOpen = item.classList.toggle('open');
+          trig.querySelector('.accordion-icon').textContent = isOpen ? '−' : '+';
+        });
+      });
+    });
+  </script>
+</body>
+</html>

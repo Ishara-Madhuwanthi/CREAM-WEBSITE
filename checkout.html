@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Checkout — ISHCream Botanical Atelier</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="assets/js/tailwind-config.js"></script>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body class="bg-alabaster text-espresso antialiased">
+
+  <div id="site-header"></div>
+
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16">
+    <div class="mb-10">
+      <a href="shop.html" class="text-xs font-semibold uppercase tracking-widest text-gold-dark hover:underline">&larr; Back to Shop</a>
+      <h1 class="font-serif text-4xl sm:text-5xl font-medium mt-2">Ritual Checkout</h1>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+      <!-- Shipping & Payment Form -->
+      <form id="checkout-form" class="lg:col-span-7 bg-white rounded-[2rem] border border-espresso/10 p-7 sm:p-10 space-y-8 shadow-soft">
+        <div class="space-y-4">
+          <h2 class="font-serif text-2xl font-semibold">1. Contact &amp; Shipping Address</h2>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <input type="text" required placeholder="First Name" class="px-4 py-3 rounded-xl bg-alabaster border border-espresso/15 text-sm focus:outline-none focus:border-gold" />
+            <input type="text" required placeholder="Last Name" class="px-4 py-3 rounded-xl bg-alabaster border border-espresso/15 text-sm focus:outline-none focus:border-gold" />
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <input type="email" required placeholder="Email Address (for tracking)" class="px-4 py-3 rounded-xl bg-alabaster border border-espresso/15 text-sm focus:outline-none focus:border-gold" />
+            <input type="tel" required placeholder="Phone Number" class="px-4 py-3 rounded-xl bg-alabaster border border-espresso/15 text-sm focus:outline-none focus:border-gold" />
+          </div>
+          <input type="text" required placeholder="Street Address / Apartment" class="w-full px-4 py-3 rounded-xl bg-alabaster border border-espresso/15 text-sm focus:outline-none focus:border-gold" />
+          <div class="grid grid-cols-2 sm:grid-cols-3 gap-4">
+            <input type="text" required placeholder="City" class="px-4 py-3 rounded-xl bg-alabaster border border-espresso/15 text-sm focus:outline-none focus:border-gold" />
+            <input type="text" required placeholder="Postal Code" class="px-4 py-3 rounded-xl bg-alabaster border border-espresso/15 text-sm focus:outline-none focus:border-gold" />
+            <input type="text" required value="Sri Lanka" class="col-span-2 sm:col-span-1 px-4 py-3 rounded-xl bg-alabaster border border-espresso/15 text-sm focus:outline-none focus:border-gold" />
+          </div>
+        </div>
+
+        <div class="space-y-3 pt-4 border-t border-espresso/10">
+          <h2 class="font-serif text-2xl font-semibold">2. Delivery Speed</h2>
+          <label class="flex items-center justify-between p-4 rounded-2xl border border-espresso/15 bg-alabaster cursor-pointer">
+            <div class="flex items-center gap-3">
+              <input type="radio" name="shipping-method" value="standard" checked class="accent-espresso" />
+              <div>
+                <p class="text-sm font-semibold">Standard Atelier Courier (2–4 Days)</p>
+                <p class="text-xs text-stonewarm">Free on orders $75+, otherwise $8.00</p>
+              </div>
+            </div>
+            <span id="std-ship-price" class="text-sm font-bold">$8.00</span>
+          </label>
+          <label class="flex items-center justify-between p-4 rounded-2xl border border-espresso/15 bg-alabaster cursor-pointer">
+            <div class="flex items-center gap-3">
+              <input type="radio" name="shipping-method" value="priority" class="accent-espresso" />
+              <div>
+                <p class="text-sm font-semibold">Priority Temperature-Controlled Express (Next Day)</p>
+                <p class="text-xs text-stonewarm">Insured chilled courier</p>
+              </div>
+            </div>
+            <span class="text-sm font-bold">$15.00</span>
+          </label>
+        </div>
+
+        <div class="space-y-4 pt-4 border-t border-espresso/10">
+          <h2 class="font-serif text-2xl font-semibold">3. Payment Method</h2>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <label class="flex items-center gap-3 p-4 rounded-2xl border-2 border-espresso bg-alabaster cursor-pointer">
+              <input type="radio" name="pay" checked class="accent-espresso" />
+              <span class="text-sm font-semibold">Card / Apple Pay</span>
+            </label>
+            <label class="flex items-center gap-3 p-4 rounded-2xl border border-espresso/15 bg-alabaster cursor-pointer">
+              <input type="radio" name="pay" class="accent-espresso" />
+              <span class="text-sm font-semibold">Cash on Delivery</span>
+            </label>
+          </div>
+        </div>
+
+        <button type="submit" id="place-order-btn" class="w-full py-4 rounded-full bg-espresso text-alabaster text-sm font-semibold hover:bg-gold transition-colors shadow-luxury">
+          Complete Order
+        </button>
+      </form>
+
+      <!-- Order Summary -->
+      <aside class="lg:col-span-5 bg-sand/80 rounded-[2rem] border border-espresso/10 p-7 sm:p-8 space-y-6 lg:sticky lg:top-28">
+        <h2 class="font-serif text-2xl font-semibold">Order Summary</h2>
+        <div id="checkout-items" class="space-y-3 max-h-80 overflow-y-auto pr-1"></div>
+
+        <!-- Promo Code -->
+        <div class="flex gap-2 pt-2">
+          <input id="promo-input" type="text" placeholder="Promo code (try ISHGLOW15)" class="flex-1 px-4 py-2.5 rounded-full bg-white border border-espresso/15 text-xs focus:outline-none focus:border-gold" />
+          <button type="button" id="apply-promo-btn" class="px-5 py-2.5 rounded-full bg-espresso text-alabaster text-xs font-semibold hover:bg-gold transition">
+            Apply
+          </button>
+        </div>
+
+        <div class="space-y-2 pt-4 border-t border-espresso/10 text-sm">
+          <div class="flex justify-between">
+            <span class="text-stonewarm">Subtotal</span>
+            <span id="sum-subtotal" class="font-semibold">$0.00</span>
+          </div>
+          <div id="sum-discount-row" class="hidden flex justify-between text-olive font-semibold">
+            <span>Promo (ISHGLOW15 — 15%)</span>
+            <span id="sum-discount">-$0.00</span>
+          </div>
+          <div class="flex justify-between">
+            <span class="text-stonewarm">Shipping</span>
+            <span id="sum-shipping" class="font-semibold">$0.00</span>
+          </div>
+          <div class="flex justify-between pt-3 border-t border-espresso/10 text-lg font-bold">
+            <span>Total</span>
+            <span id="sum-total" class="font-serif text-3xl">$0.00</span>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <!-- Order Confirmed Modal -->
+  <div id="order-success-modal" class="fixed inset-0 z-50 hidden flex items-center justify-center p-4">
+    <div class="absolute inset-0 bg-espresso/70 backdrop-blur-sm"></div>
+    <div class="relative bg-alabaster rounded-[2.25rem] max-w-md w-full p-8 sm:p-10 text-center space-y-5 shadow-2xl border border-gold/30">
+      <div class="w-16 h-16 rounded-full bg-olive/15 text-olive mx-auto flex items-center justify-center text-3xl">&#10003;</div>
+      <span class="text-xs uppercase tracking-[0.25em] text-gold-dark font-semibold">Order Confirmed</span>
+      <h2 class="font-serif text-3xl font-semibold">Your Glow Ritual is On Its Way!</h2>
+      <p id="order-ref" class="text-sm text-stonewarm"></p>
+      <a href="index.html" class="block w-full py-3.5 rounded-full bg-espresso text-alabaster text-sm font-semibold hover:bg-gold transition">
+        Return to ISHCream Home
+      </a>
+    </div>
+  </div>
+
+  <div id="site-footer"></div>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      let promoApplied = false;
+      let shippingType = 'standard';
+
+      function renderCheckout() {
+        const { cart, subtotal } = window.ISHCart.getCartStats();
+        const itemsHost = document.getElementById('checkout-items');
+
+        if (cart.length === 0) {
+          itemsHost.innerHTML = `
+            <div class="p-6 rounded-2xl bg-white/70 text-center space-y-2">
+              <p class="text-sm text-stonewarm">Your bag is currently empty.</p>
+              <a href="shop.html" class="inline-block text-xs font-semibold text-gold-dark underline">Browse ISHCream Collection</a>
+            </div>
+          `;
+        } else {
+          itemsHost.innerHTML = cart
+            .map(
+              (item) => `
+              <div class="flex items-center gap-3 p-3 rounded-2xl bg-white border border-espresso/10">
+                <img src="${item.image}" alt="${item.name}" class="w-14 h-14 rounded-xl object-cover bg-sand shrink-0" />
+                <div class="flex-1 min-w-0">
+                  <p class="text-xs font-semibold truncate">${item.name}</p>
+                  <p class="text-[11px] text-stonewarm">${item.size} &times; ${item.qty}</p>
+                </div>
+                <span class="text-sm font-bold">$${(item.price * item.qty).toFixed(2)}</span>
+              </div>
+            `
+            )
+            .join('');
+        }
+
+        const discount = promoApplied ? +(subtotal * 0.15).toFixed(2) : 0;
+        const stdShip = subtotal >= 75 || subtotal === 0 ? 0 : 8;
+        const shipCost = shippingType === 'priority' ? (subtotal === 0 ? 0 : 15) : stdShip;
+
+        document.getElementById('std-ship-price').textContent = stdShip === 0 ? 'FREE' : '$8.00';
+        document.getElementById('sum-subtotal').textContent = `$${subtotal.toFixed(2)}`;
+        document.getElementById('sum-shipping').textContent = shipCost === 0 ? 'FREE' : `$${shipCost.toFixed(2)}`;
+
+        const discRow = document.getElementById('sum-discount-row');
+        if (promoApplied && discount > 0) {
+          discRow.classList.remove('hidden');
+          document.getElementById('sum-discount').textContent = `-$${discount.toFixed(2)}`;
+        } else {
+          discRow.classList.add('hidden');
+        }
+
+        const total = Math.max(0, subtotal - discount + shipCost);
+        document.getElementById('sum-total').textContent = `$${total.toFixed(2)}`;
+      }
+
+      document.getElementById('apply-promo-btn').addEventListener('click', () => {
+        const val = document.getElementById('promo-input').value.trim().toUpperCase();
+        if (val === 'ISHGLOW15') {
+          promoApplied = true;
+          window.ISHCart.showToast('Promo ISHGLOW15 applied: 15% off!');
+          renderCheckout();
+        } else {
+          window.ISHCart.showToast('Try code ISHGLOW15 for 15% off!');
+        }
+      });
+
+      document.querySelectorAll('input[name="shipping-method"]').forEach((r) => {
+        r.addEventListener('change', (e) => {
+          shippingType = e.target.value;
+          renderCheckout();
+        });
+      });
+
+      document.getElementById('checkout-form').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const { cart } = window.ISHCart.getCartStats();
+        if (cart.length === 0) {
+          window.ISHCart.showToast('Please add an ISHCream jar to your bag first.');
+          return;
+        }
+        const ref = 'ISH-' + Math.floor(100000 + Math.random() * 900000);
+        document.getElementById('order-ref').textContent = `Confirmation #${ref}. We've emailed your tracking details and batch certificate.`;
+        window.ISHCart.clearCart();
+        document.getElementById('order-success-modal').classList.remove('hidden');
+      });
+
+      window.addEventListener('ishcream:cartUpdated', renderCheckout);
+      renderCheckout();
+    });
+  </script>
+</body>
+</html>

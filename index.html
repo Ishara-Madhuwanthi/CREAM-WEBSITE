@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ISHCream — Botanical Radiance & Barrier Renewal Skincare</title>
+  <meta name="description" content="Discover ISHCream: luxury saffron-peptide and bio-ceramide skincare crafted for 24-hour hydration, barrier repair, and effortless glass-skin luminosity." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="assets/js/tailwind-config.js"></script>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body class="bg-alabaster text-espresso antialiased selection:bg-gold/25">
+
+  <!-- Shared Header -->
+  <div id="site-header"></div>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="relative overflow-hidden bg-grain pt-10 pb-20 lg:pt-16 lg:pb-28">
+      <!-- Subtle Decorative Glow -->
+      <div class="pointer-events-none absolute -top-24 -right-24 w-[480px] h-[480px] rounded-full bg-gold/10 blur-3xl"></div>
+      <div class="pointer-events-none absolute bottom-0 -left-24 w-[360px] h-[360px] rounded-full bg-oat/70 blur-3xl"></div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        <!-- Hero Text -->
+        <div class="lg:col-span-6 space-y-7 z-10">
+          <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-sand border border-gold/25 text-xs font-semibold uppercase tracking-[0.2em] text-gold-dark">
+            <span class="w-2 h-2 rounded-full bg-gold animate-pulse"></span>
+            Small-Batch Botanical Atelier
+          </div>
+
+          <h1 class="font-serif text-5xl sm:text-6xl lg:text-7xl font-medium tracking-tight leading-[1.02] text-espresso">
+            Velvet Radiance,
+            <span class="italic font-normal text-gold-dark">Sculpted</span> From
+            Saffron &amp; Ceramides.
+          </h1>
+
+          <p class="text-base sm:text-lg text-stonewarm max-w-xl leading-relaxed">
+            Meet <strong class="text-espresso font-semibold">ISHCream</strong> — our clinically calibrated cloud-whipped moisturizer that floods thirsty skin with 24-hour hydration, rebuilds weakened barriers, and unveils a lit-from-within glow.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-4 pt-1">
+            <a href="product.html?id=ishcream-signature" class="inline-flex items-center gap-3 px-8 py-4 rounded-full bg-espresso text-alabaster text-sm font-semibold tracking-wide hover:bg-gold transition-all shadow-luxury">
+              Shop Signature Jar — $68
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
+              </svg>
+            </a>
+            <button onclick="window.ISHCart.addToCart('ishcream-signature', '50 ml', 1, true)" class="inline-flex items-center gap-2 px-7 py-4 rounded-full border border-espresso/20 bg-white/60 hover:bg-sand text-sm font-semibold text-espresso transition">
+              + Quick Add to Bag
+            </button>
+          </div>
+
+          <!-- Social Proof Mini Strip -->
+          <div class="pt-4 flex flex-wrap items-center gap-6 border-t border-espresso/10">
+            <div class="flex items-center gap-2">
+              <div class="text-gold text-sm tracking-tighter">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              <span class="text-xs font-semibold text-espresso">4.9 / 5</span>
+              <span class="text-xs text-stonewarm">(1,120+ Verified Reviews)</span>
+            </div>
+            <div class="h-4 w-px bg-espresso/15 hidden sm:block"></div>
+            <a href="contact.html#skin-quiz" class="text-xs font-semibold uppercase tracking-widest text-gold-dark hover:underline underline-offset-4">
+              Take the 60s Skin Ritual Quiz &rarr;
+            </a>
+          </div>
+        </div>
+
+        <!-- Hero Visual -->
+        <div class="lg:col-span-6 relative">
+          <div class="relative rounded-[2.25rem] overflow-hidden shadow-luxury bg-sand aspect-[4/3] lg:aspect-[5/4] border border-white/60">
+            <img src="assets/images/hero-ishcream.jpg" alt="ISHCream Signature Frosted Glass Jar on Travertine Stone" class="w-full h-full object-cover" />
+            <div class="absolute inset-0 bg-gradient-to-t from-espresso/25 via-transparent to-transparent"></div>
+          </div>
+
+          <!-- Floating Glassmorphic Card Top Right -->
+          <div class="animate-float hidden sm:flex absolute -top-5 -right-4 lg:-right-6 glass-panel rounded-2xl p-4 shadow-soft items-center gap-3.5 max-w-[240px]">
+            <div class="w-11 h-11 rounded-full bg-espresso text-gold-light flex items-center justify-center font-serif text-lg font-bold shrink-0">
+              +42%
+            </div>
+            <div>
+              <p class="text-xs font-bold text-espresso">Visible Luminosity</p>
+              <p class="text-[11px] text-stonewarm">Measured in 14-day clinical trial</p>
+            </div>
+          </div>
+
+          <!-- Floating Texture Card Bottom Left -->
+          <div class="hidden sm:flex absolute -bottom-6 -left-4 lg:-left-8 glass-panel rounded-2xl p-3.5 shadow-luxury items-center gap-3.5 max-w-[270px]">
+            <img src="assets/images/cream-texture.jpg" alt="Silky ISHCream texture" class="w-14 h-14 rounded-xl object-cover shrink-0 border border-white" />
+            <div>
+              <span class="text-[10px] uppercase tracking-widest text-gold-dark font-semibold">Cloud-Whipped</span>
+              <p class="text-xs font-semibold text-espresso">Zero Pilling &bull; Non-Comedogenic</p>
+              <p class="text-[11px] text-stonewarm">Melts in 8 seconds</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Infinite Editorial Marquee -->
+    <div class="bg-espresso text-alabaster py-4 border-y border-gold/20 overflow-hidden">
+      <div class="animate-marquee flex items-center gap-10 text-xs uppercase tracking-[0.28em] font-medium">
+        <span>Kashmiri Saffron Actives</span>
+        <span class="text-gold-light">&diams;</span>
+        <span>5 Bio-Identical Ceramides</span>
+        <span class="text-gold-light">&diams;</span>
+        <span>1.5% Plant Bakuchiol</span>
+        <span class="text-gold-light">&diams;</span>
+        <span>Dermatologist Clinically Tested</span>
+        <span class="text-gold-light">&diams;</span>
+        <span>100% Vegan &amp; Refillable Glass</span>
+        <span class="text-gold-light">&diams;</span>
+        <span>24-Hour Barrier Hydration</span>
+        <span class="text-gold-light">&diams;</span>
+        <span>Kashmiri Saffron Actives</span>
+        <span class="text-gold-light">&diams;</span>
+        <span>5 Bio-Identical Ceramides</span>
+        <span class="text-gold-light">&diams;</span>
+        <span>1.5% Plant Bakuchiol</span>
+        <span class="text-gold-light">&diams;</span>
+        <span>Dermatologist Clinically Tested</span>
+        <span class="text-gold-light">&diams;</span>
+        <span>100% Vegan &amp; Refillable Glass</span>
+        <span class="text-gold-light">&diams;</span>
+        <span>24-Hour Barrier Hydration</span>
+        <span class="text-gold-light">&diams;</span>
+      </div>
+    </div>
+
+    <!-- Formula Architecture Section -->
+    <section class="py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        <div class="lg:col-span-5" data-reveal>
+          <div class="relative rounded-[2rem] overflow-hidden aspect-[4/5] bg-sand shadow-luxury">
+            <img src="assets/images/cream-texture.jpg" alt="ISHCream whipped botanical cream texture" class="w-full h-full object-cover" />
+            <div class="absolute bottom-5 left-5 right-5 glass-dark text-alabaster rounded-2xl p-4">
+              <p class="text-[10px] uppercase tracking-[0.22em] text-gold-light">Lamellar Emulsion Tech</p>
+              <p class="text-sm font-medium mt-1">Micro-whipped at 4°C to preserve delicate saffron antioxidants and peptides.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7 space-y-8" data-reveal data-reveal-delay="100">
+          <div>
+            <span class="text-xs uppercase tracking-[0.25em] text-gold-dark font-semibold">Why ISHCream Works</span>
+            <h2 class="font-serif text-4xl sm:text-5xl font-medium mt-2 leading-tight">
+              One intelligent jar that replaces your serum, barrier balm &amp; primer.
+            </h2>
+          </div>
+
+          <!-- Interactive Benefit Tabs -->
+          <div class="flex flex-wrap gap-2" id="benefit-tabs">
+            <button data-tab="hydration" class="benefit-tab px-5 py-2.5 rounded-full text-xs font-semibold uppercase tracking-wider bg-espresso text-alabaster transition">
+              01. Deep Hydration
+            </button>
+            <button data-tab="brightness" class="benefit-tab px-5 py-2.5 rounded-full text-xs font-semibold uppercase tracking-wider bg-sand text-espresso hover:bg-oat transition">
+              02. Saffron Glow
+            </button>
+            <button data-tab="barrier" class="benefit-tab px-5 py-2.5 rounded-full text-xs font-semibold uppercase tracking-wider bg-sand text-espresso hover:bg-oat transition">
+              03. Barrier Shield
+            </button>
+          </div>
+
+          <div id="benefit-panel" class="p-7 rounded-3xl bg-sand/75 border border-espresso/10 space-y-4">
+            <!-- Populated by inline script -->
+          </div>
+
+          <div class="grid grid-cols-3 gap-4 pt-2">
+            <div class="p-4 rounded-2xl bg-white border border-espresso/10">
+              <p class="font-serif text-3xl font-semibold text-gold-dark">98%</p>
+              <p class="text-xs text-stonewarm mt-1">Reported softer, calmer skin overnight</p>
+            </div>
+            <div class="p-4 rounded-2xl bg-white border border-espresso/10">
+              <p class="font-serif text-3xl font-semibold text-gold-dark">24h</p>
+              <p class="text-xs text-stonewarm mt-1">Continuous moisture retention lock</p>
+            </div>
+            <div class="p-4 rounded-2xl bg-white border border-espresso/10">
+              <p class="font-serif text-3xl font-semibold text-gold-dark">0%</p>
+              <p class="text-xs text-stonewarm mt-1">Parabens, silicones, or synthetic dyes</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured ISHCream Collection -->
+    <section class="py-20 bg-sand/60 border-y border-espresso/10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-12" data-reveal>
+          <div>
+            <span class="text-xs uppercase tracking-[0.25em] text-gold-dark font-semibold">The Collection</span>
+            <h2 class="font-serif text-4xl sm:text-5xl font-medium mt-2">Curated Formulations</h2>
+          </div>
+          <a href="shop.html" class="inline-flex items-center gap-2 text-sm font-semibold text-espresso hover:text-gold-dark transition">
+            Explore All 6 Formulations
+            <span>&rarr;</span>
+          </a>
+        </div>
+
+        <div id="home-products-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <!-- Rendered from ISH_DATA -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Clinical Results & Visual Comparison -->
+    <section class="py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        <div class="lg:col-span-6 space-y-6" data-reveal>
+          <span class="text-xs uppercase tracking-[0.25em] text-gold-dark font-semibold">Real Skin Transformation</span>
+          <h2 class="font-serif text-4xl sm:text-5xl font-medium leading-tight">
+            Witness the 14-Day <span class="italic text-gold-dark">Glass-Skin</span> Shift.
+          </h2>
+          <p class="text-stonewarm leading-relaxed">
+            Drag the comparison slider to preview how ISHCream calms dehydrated dullness into balanced, luminous skin clarity. Tested across 120 participants in tropical and dry climates.
+          </p>
+
+          <div class="space-y-4 pt-2">
+            <div>
+              <div class="flex justify-between text-xs font-semibold mb-1.5">
+                <span>Barrier Moisture Retention</span>
+                <span class="text-gold-dark">96%</span>
+              </div>
+              <div class="h-2 bg-sand rounded-full overflow-hidden">
+                <div class="h-full bg-espresso rounded-full" style="width: 96%"></div>
+              </div>
+            </div>
+            <div>
+              <div class="flex justify-between text-xs font-semibold mb-1.5">
+                <span>Even Skin Tone &amp; Radiance</span>
+                <span class="text-gold-dark">92%</span>
+              </div>
+              <div class="h-2 bg-sand rounded-full overflow-hidden">
+                <div class="h-full bg-gold rounded-full" style="width: 92%"></div>
+              </div>
+            </div>
+            <div>
+              <div class="flex justify-between text-xs font-semibold mb-1.5">
+                <span>Visible Reduction in Dry Fine Lines</span>
+                <span class="text-gold-dark">89%</span>
+              </div>
+              <div class="h-2 bg-sand rounded-full overflow-hidden">
+                <div class="h-full bg-olive rounded-full" style="width: 89%"></div>
+              </div>
+            </div>
+          </div>
+
+          <a href="ingredients.html" class="inline-flex items-center gap-2 px-7 py-3.5 rounded-full border border-espresso text-sm font-semibold hover:bg-espresso hover:text-alabaster transition">
+            Read the Clinical Dossier &rarr;
+          </a>
+        </div>
+
+        <!-- Draggable Before / After Slider -->
+        <div class="lg:col-span-6" data-reveal data-reveal-delay="150">
+          <div id="compare-widget" class="compare-container rounded-[2rem] aspect-[4/4] sm:aspect-[5/4] shadow-luxury border border-espresso/10">
+            <!-- Base (Before - muted tone) -->
+            <img src="assets/images/model-glow.jpg" alt="Day 1 Skin Texture" class="w-full h-full object-cover grayscale-[45%] contrast-[0.9] brightness-95" />
+            <span class="absolute top-4 left-4 z-10 px-3 py-1 rounded-full bg-espresso/75 text-alabaster text-[11px] font-semibold tracking-wider uppercase">
+              Day 01 &bull; Dehydrated
+            </span>
+
+            <!-- Overlay (After - radiant glow) -->
+            <div id="compare-after" class="compare-after-layer">
+              <img src="assets/images/model-glow.jpg" alt="Day 14 ISHCream Radiance" class="w-full h-full object-cover saturate-[1.12] brightness-[1.03]" />
+            </div>
+            <span class="absolute top-4 right-4 z-10 px-3 py-1 rounded-full bg-gold text-alabaster text-[11px] font-semibold tracking-wider uppercase">
+              Day 14 &bull; ISHCream Glow
+            </span>
+
+            <!-- Handle -->
+            <div id="compare-handle" class="compare-handle">
+              <div class="compare-knob text-xs font-bold tracking-tighter">&harr;</div>
+            </div>
+          </div>
+          <p class="text-center text-xs text-stonewarm mt-3">Drag horizontally to compare skin luminosity</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Editorial Ritual Bento -->
+    <section class="py-20 bg-espresso text-alabaster">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-14" data-reveal>
+          <span class="text-xs uppercase tracking-[0.28em] text-gold-light font-semibold">The 60-Second Ritual</span>
+          <h2 class="font-serif text-4xl sm:text-5xl font-medium mt-2">Designed for Morning &amp; Midnight</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+          <div class="md:col-span-5 rounded-3xl overflow-hidden relative min-h-[380px] group" data-reveal>
+            <img src="assets/images/spa-ritual.jpg" alt="Morning vanity ritual with ISHCream" class="w-full h-full object-cover product-card-img" />
+            <div class="absolute inset-0 bg-gradient-to-t from-espresso/85 via-espresso/20 to-transparent"></div>
+            <div class="absolute bottom-6 left-6 right-6">
+              <span class="text-xs uppercase tracking-widest text-gold-light">Step 01 &bull; AM Shield</span>
+              <h3 class="font-serif text-2xl font-medium mt-1">Press &amp; Prime</h3>
+              <p class="text-sm text-alabaster/80 mt-1">Warm a pearl-sized scoop of Signature Cream between fingertips and press onto damp skin for instant cushion.</p>
+            </div>
+          </div>
+
+          <div class="md:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-6">
+            <div class="rounded-3xl bg-white/5 border border-white/10 p-7 flex flex-col justify-between" data-reveal data-reveal-delay="100">
+              <div>
+                <span class="inline-block px-3 py-1 rounded-full bg-gold/20 text-gold-light text-[11px] uppercase tracking-widest font-semibold">Step 02 &bull; Actives</span>
+                <h3 class="font-serif text-2xl font-medium mt-4">Botanical Synergy</h3>
+                <p class="text-sm text-alabaster/75 mt-2 leading-relaxed">
+                  Kashmiri saffron pairs with niacinamide and 4D hyaluronic acid to brighten uneven patches while pulling moisture deep into the epidermis.
+                </p>
+              </div>
+              <a href="ingredients.html" class="mt-6 text-xs font-semibold uppercase tracking-widest text-gold-light hover:underline">Explore Actives &rarr;</a>
+            </div>
+
+            <div class="rounded-3xl bg-white/5 border border-white/10 p-7 flex flex-col justify-between" data-reveal data-reveal-delay="200">
+              <div>
+                <span class="inline-block px-3 py-1 rounded-full bg-gold/20 text-gold-light text-[11px] uppercase tracking-widest font-semibold">Step 03 &bull; PM Repair</span>
+                <h3 class="font-serif text-2xl font-medium mt-4">Overnight Renewal</h3>
+                <p class="text-sm text-alabaster/75 mt-2 leading-relaxed">
+                  Layer Velvet Night Recovery or 2 drops of Golden Squalane Booster before bed to lock in cellular lipid repair until dawn.
+                </p>
+              </div>
+              <a href="shop.html?category=night" class="mt-6 text-xs font-semibold uppercase tracking-widest text-gold-light hover:underline">Shop Night Care &rarr;</a>
+            </div>
+
+            <div class="sm:col-span-2 rounded-3xl overflow-hidden relative min-h-[210px] flex items-end p-7 group" data-reveal data-reveal-delay="250">
+              <img src="assets/images/collection-trio.jpg" alt="ISHCream Botanical Collection" class="absolute inset-0 w-full h-full object-cover product-card-img" />
+              <div class="absolute inset-0 bg-gradient-to-r from-espresso/90 via-espresso/60 to-transparent"></div>
+              <div class="relative z-10 max-w-lg">
+                <span class="text-xs uppercase tracking-widest text-gold-light">100% Traceable Harvests</span>
+                <h3 class="font-serif text-2xl sm:text-3xl font-medium mt-1">Cold-infused without harsh heat or synthetic fillers.</h3>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Customer Testimonials -->
+    <section class="py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-12" data-reveal>
+        <div>
+          <span class="text-xs uppercase tracking-[0.25em] text-gold-dark font-semibold">Verified Community</span>
+          <h2 class="font-serif text-4xl sm:text-5xl font-medium mt-2">Glowing Words</h2>
+        </div>
+        <div class="flex items-center gap-3 px-4 py-2.5 rounded-full bg-sand border border-espresso/10">
+          <span class="text-gold text-base">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+          <span class="text-xs font-semibold">4.9 Average Across 1,120+ Jars Sold</span>
+        </div>
+      </div>
+
+      <div id="home-testimonials" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <!-- Populated from ISH_DATA.testimonials -->
+      </div>
+    </section>
+
+    <!-- Quiz CTA Banner -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-8" data-reveal>
+      <div class="rounded-[2.5rem] bg-sand border border-gold/25 p-8 sm:p-14 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+        <div class="lg:col-span-8 space-y-4">
+          <span class="text-xs uppercase tracking-[0.25em] text-gold-dark font-semibold">Personalized Skincare</span>
+          <h2 class="font-serif text-3xl sm:text-5xl font-medium">Unsure which ISHCream matches your skin type?</h2>
+          <p class="text-stonewarm max-w-2xl">
+            Answer 4 quick questions about your climate, skin goals, and sensitivity to get a tailored morning-to-night ISHCream prescription.
+          </p>
+        </div>
+        <div class="lg:col-span-4 flex lg:justify-end">
+          <a href="contact.html#skin-quiz" class="inline-flex items-center gap-3 px-8 py-4 rounded-full bg-espresso text-alabaster text-sm font-semibold hover:bg-gold transition-colors shadow-luxury">
+            Start 60-Second Quiz &rarr;
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Shared Footer -->
+  <div id="site-footer"></div>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // 1. Benefit Tabs
+      const tabContent = {
+        hydration: {
+          title: '4D Multi-Depth Hydration Matrix',
+          body: 'Four molecular weights of hyaluronic acid work together with 8% sugarcane squalane to hydrate surface flaking instantly while building lasting water reserves inside the skin.',
+          tags: ['4D Hyaluronic Acid', '8% Bio-Squalane', 'Glycerin Humectant'],
+        },
+        brightness: {
+          title: 'Kashmiri Saffron & Niacinamide Radiance',
+          body: 'Hand-harvested saffron crocin brightens post-acne marks and tired dullness while 5% ultra-pure niacinamide visibly refines pores for an effortless glass-skin sheen.',
+          tags: ['2% Saffron Extract', '5% Niacinamide', 'Nordic Cloudberry'],
+        },
+        barrier: {
+          title: 'Triple Bio-Ceramide Lipid Repair',
+          body: 'Formulated with Ceramides NP, AP, and EOP at the exact golden ratio of healthy human skin to calm redness, soothe retinoid dryness, and lock moisture for 24 hours.',
+          tags: ['Ceramide NP/AP/EOP', 'Panthenol B5', 'Chamomile Ferment'],
+        },
+      };
+
+      const panel = document.getElementById('benefit-panel');
+      function renderTab(key) {
+        const d = tabContent[key];
+        panel.innerHTML = `
+          <h3 class="font-serif text-2xl sm:text-3xl font-medium text-espresso">${d.title}</h3>
+          <p class="text-sm sm:text-base text-stonewarm leading-relaxed">${d.body}</p>
+          <div class="flex flex-wrap gap-2 pt-2">
+            ${d.tags.map((t) => `<span class="px-3 py-1 rounded-full bg-white text-xs font-medium text-espresso border border-espresso/10">${t}</span>`).join('')}
+          </div>
+        `;
+      }
+      renderTab('hydration');
+
+      document.querySelectorAll('.benefit-tab').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('.benefit-tab').forEach((b) => {
+            b.className = 'benefit-tab px-5 py-2.5 rounded-full text-xs font-semibold uppercase tracking-wider bg-sand text-espresso hover:bg-oat transition';
+          });
+          btn.className = 'benefit-tab px-5 py-2.5 rounded-full text-xs font-semibold uppercase tracking-wider bg-espresso text-alabaster transition';
+          renderTab(btn.dataset.tab);
+        });
+      });
+
+      // 2. Render Top 4 Products
+      const grid = document.getElementById('home-products-grid');
+      const featured = window.ISH_DATA.products.slice(0, 4);
+      grid.innerHTML = featured
+        .map(
+          (p) => `
+          <article class="group bg-white rounded-3xl border border-espresso/10 overflow-hidden flex flex-col justify-between shadow-sm hover:shadow-luxury transition-all duration-300">
+            <div>
+              <div class="relative aspect-[4/4] bg-sand overflow-hidden">
+                <a href="product.html?id=${p.id}" class="block w-full h-full">
+                  <img src="${p.image}" alt="${p.name}" class="w-full h-full object-cover product-card-img" />
+                </a>
+                <span class="absolute top-3.5 left-3.5 px-3 py-1 rounded-full bg-alabaster/90 backdrop-blur text-[10px] font-bold uppercase tracking-widest text-gold-dark">
+                  ${p.badge}
+                </span>
+                <button onclick="window.ISHCart.openQuickView('${p.id}')" class="absolute bottom-3.5 right-3.5 px-3.5 py-1.5 rounded-full bg-espresso/85 text-alabaster text-[11px] font-semibold opacity-0 group-hover:opacity-100 translate-y-2 group-hover:translate-y-0 transition-all">
+                  Quick View
+                </button>
+              </div>
+              <div class="p-5">
+                <div class="flex items-center justify-between text-xs text-stonewarm mb-1.5">
+                  <span>&#9733; ${p.rating} (${p.reviewCount})</span>
+                  <span>${p.sizes[0].label}</span>
+                </div>
+                <a href="product.html?id=${p.id}" class="font-serif text-xl font-semibold text-espresso hover:text-gold-dark transition leading-snug block">
+                  ${p.name}
+                </a>
+                <p class="text-xs text-stonewarm mt-1 line-clamp-2">${p.subtitle}</p>
+              </div>
+            </div>
+            <div class="px-5 pb-5 pt-2 flex items-center justify-between gap-2">
+              <div>
+                <span class="text-base font-bold text-espresso">$${p.price}</span>
+                ${p.compareAtPrice ? `<span class="text-xs text-stonewarm line-through ml-1">$${p.compareAtPrice}</span>` : ''}
+              </div>
+              <button onclick="window.ISHCart.addToCart('${p.id}', '${p.sizes[Math.min(1, p.sizes.length - 1)].label}', 1, true)" class="px-4 py-2 rounded-full bg-espresso text-alabaster text-xs font-semibold hover:bg-gold transition-colors">
+                Add to Bag
+              </button>
+            </div>
+          </article>
+        `
+        )
+        .join('');
+
+      // 3. Before / After Draggable Slider
+      const widget = document.getElementById('compare-widget');
+      const afterLayer = document.getElementById('compare-after');
+      const handle = document.getElementById('compare-handle');
+      let dragging = false;
+
+      function setComparePos(clientX) {
+        const rect = widget.getBoundingClientRect();
+        let pct = ((clientX - rect.left) / rect.width) * 100;
+        pct = Math.max(8, Math.min(92, pct));
+        afterLayer.style.clipPath = `inset(0 0 0 ${pct}%)`;
+        handle.style.left = `${pct}%`;
+      }
+
+      widget.addEventListener('mousedown', (e) => {
+        dragging = true;
+        setComparePos(e.clientX);
+      });
+      window.addEventListener('mousemove', (e) => {
+        if (dragging) setComparePos(e.clientX);
+      });
+      window.addEventListener('mouseup', () => (dragging = false));
+
+      widget.addEventListener('touchstart', (e) => {
+        dragging = true;
+        setComparePos(e.touches[0].clientX);
+      });
+      window.addEventListener('touchmove', (e) => {
+        if (dragging && e.touches[0]) setComparePos(e.touches[0].clientX);
+      });
+      window.addEventListener('touchend', () => (dragging = false));
+
+      // 4. Testimonials
+      const testHost = document.getElementById('home-testimonials');
+      testHost.innerHTML = window.ISH_DATA.testimonials
+        .map(
+          (t) => `
+          <div class="p-6 rounded-3xl bg-sand/70 border border-espresso/10 flex flex-col justify-between space-y-5">
+            <div class="space-y-3">
+              <div class="text-gold text-sm">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+              <p class="text-sm text-espresso/90 leading-relaxed">"${t.quote}"</p>
+            </div>
+            <div class="pt-4 border-t border-espresso/10">
+              <p class="text-sm font-semibold text-espresso">${t.name}</p>
+              <p class="text-xs text-stonewarm">${t.skinType}</p>
+              <p class="text-[11px] text-gold-dark font-medium mt-1">${t.product}</p>
+            </div>
+          </div>
+        `
+        )
+        .join('');
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shop Collection — ISHCream Botanical Skincare</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="assets/js/tailwind-config.js"></script>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body class="bg-alabaster text-espresso antialiased">
+
+  <div id="site-header"></div>
+
+  <main>
+    <!-- Shop Hero Banner -->
+    <section class="bg-sand/75 border-b border-espresso/10 py-14 sm:py-20">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row md:items-end justify-between gap-6">
+        <div class="space-y-3 max-w-2xl">
+          <span class="text-xs uppercase tracking-[0.25em] text-gold-dark font-semibold">The Apothecary</span>
+          <h1 class="font-serif text-4xl sm:text-6xl font-medium">Shop ISHCream Formulations</h1>
+          <p class="text-stonewarm text-sm sm:text-base">
+            Small-batch botanical creams, overnight recovery balms, and refillable glass ritual sets crafted for radiant, resilient skin.
+          </p>
+        </div>
+        <div class="flex items-center gap-3 text-xs text-stonewarm bg-white px-4 py-2.5 rounded-full border border-espresso/10">
+          <span class="w-2 h-2 rounded-full bg-olive"></span>
+          <span>Free Express Shipping over $75 &bull; 30-Day Glow Guarantee</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Filter, Search & Sort Controls -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-10 pb-6">
+      <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 pb-6 border-b border-espresso/10">
+        <!-- Category Pills -->
+        <div class="flex flex-wrap gap-2" id="shop-filters">
+          <button data-cat="all" class="filter-pill px-5 py-2.5 rounded-full text-xs font-semibold uppercase tracking-wider bg-espresso text-alabaster transition">
+            All Products
+          </button>
+          <button data-cat="moisturizers" class="filter-pill px-5 py-2.5 rounded-full text-xs font-semibold uppercase tracking-wider bg-sand text-espresso hover:bg-oat transition">
+            Day Creams
+          </button>
+          <button data-cat="night" class="filter-pill px-5 py-2.5 rounded-full text-xs font-semibold uppercase tracking-wider bg-sand text-espresso hover:bg-oat transition">
+            Night &amp; Eye Care
+          </button>
+          <button data-cat="bundles" class="filter-pill px-5 py-2.5 rounded-full text-xs font-semibold uppercase tracking-wider bg-sand text-espresso hover:bg-oat transition">
+            Sets &amp; Boosters
+          </button>
+        </div>
+
+        <!-- Search & Sort -->
+        <div class="flex flex-wrap items-center gap-3">
+          <div class="relative flex-1 sm:flex-initial">
+            <input id="shop-search" type="text" placeholder="Filter by skin concern or active..." class="w-full sm:w-64 pl-10 pr-4 py-2.5 rounded-full bg-white border border-espresso/15 text-xs focus:outline-none focus:border-gold" />
+            <svg class="w-4 h-4 text-stonewarm absolute left-3.5 top-1/2 -translate-y-1/2" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35m0 0A7.5 7.5 0 1010.5 18a7.5 7.5 0 006.15-3.35z" />
+            </svg>
+          </div>
+          <select id="shop-sort" class="px-4 py-2.5 rounded-full bg-white border border-espresso/15 text-xs font-medium focus:outline-none focus:border-gold">
+            <option value="featured">Sort: Featured</option>
+            <option value="price-asc">Price: Low to High</option>
+            <option value="price-desc">Price: High to Low</option>
+            <option value="rating">Top Rated</option>
+          </select>
+        </div>
+      </div>
+
+      <p id="shop-count-label" class="text-xs text-stonewarm mt-4">Showing 6 formulations</p>
+    </section>
+
+    <!-- Product Grid -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-20">
+      <div id="shop-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+        <!-- Rendered via JS -->
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const params = new URLSearchParams(window.location.search);
+      let activeCat = params.get('category') || 'all';
+      let searchQuery = '';
+      let sortMode = 'featured';
+
+      const grid = document.getElementById('shop-grid');
+      const countLabel = document.getElementById('shop-count-label');
+      const pills = document.querySelectorAll('.filter-pill');
+      const searchInput = document.getElementById('shop-search');
+      const sortSelect = document.getElementById('shop-sort');
+
+      function updatePills() {
+        pills.forEach((p) => {
+          const isMatch = p.dataset.cat === activeCat;
+          p.className = isMatch
+            ? 'filter-pill px-5 py-2.5 rounded-full text-xs font-semibold uppercase tracking-wider bg-espresso text-alabaster transition'
+            : 'filter-pill px-5 py-2.5 rounded-full text-xs font-semibold uppercase tracking-wider bg-sand text-espresso hover:bg-oat transition';
+        });
+      }
+
+      function renderProducts() {
+        let list = [...window.ISH_DATA.products];
+
+        if (activeCat !== 'all') {
+          list = list.filter((p) => p.category === activeCat);
+        }
+
+        if (searchQuery.trim()) {
+          const q = searchQuery.toLowerCase();
+          list = list.filter(
+            (p) =>
+              p.name.toLowerCase().includes(q) ||
+              p.subtitle.toLowerCase().includes(q) ||
+              p.shortDesc.toLowerCase().includes(q) ||
+              p.keyActives.some((a) => a.toLowerCase().includes(q)) ||
+              p.skinTypes.some((s) => s.toLowerCase().includes(q))
+          );
+        }
+
+        if (sortMode === 'price-asc') list.sort((a, b) => a.price - b.price);
+        if (sortMode === 'price-desc') list.sort((a, b) => b.price - a.price);
+        if (sortMode === 'rating') list.sort((a, b) => b.rating - a.rating);
+
+        countLabel.textContent = `Showing ${list.length} ${list.length === 1 ? 'formulation' : 'formulations'}`;
+
+        if (list.length === 0) {
+          grid.innerHTML = `
+            <div class="col-span-full py-16 text-center bg-sand/60 rounded-3xl border border-espresso/10 space-y-3">
+              <p class="font-serif text-2xl">No matching ISHCream formulas found</p>
+              <p class="text-sm text-stonewarm">Try clearing your filter or search terms.</p>
+              <button id="reset-shop-filters" class="px-6 py-2.5 rounded-full bg-espresso text-alabaster text-xs font-semibold">Reset Filters</button>
+            </div>
+          `;
+          document.getElementById('reset-shop-filters')?.addEventListener('click', () => {
+            activeCat = 'all';
+            searchQuery = '';
+            searchInput.value = '';
+            updatePills();
+            renderProducts();
+          });
+          return;
+        }
+
+        grid.innerHTML = list
+          .map((p) => {
+            const defaultSize = p.sizes[Math.min(1, p.sizes.length - 1)] || p.sizes[0];
+            return `
+              <article class="group bg-white rounded-3xl border border-espresso/10 overflow-hidden flex flex-col justify-between shadow-sm hover:shadow-luxury transition-all duration-300">
+                <div>
+                  <div class="relative aspect-[4/4] bg-sand overflow-hidden">
+                    <a href="product.html?id=${p.id}" class="block w-full h-full">
+                      <img src="${p.image}" alt="${p.name}" class="w-full h-full object-cover product-card-img" />
+                    </a>
+                    <span class="absolute top-4 left-4 px-3.5 py-1 rounded-full bg-alabaster/90 backdrop-blur text-[10px] font-bold uppercase tracking-widest text-gold-dark">
+                      ${p.badge}
+                    </span>
+                    <button onclick="window.ISHCart.openQuickView('${p.id}')" class="absolute bottom-4 right-4 px-4 py-2 rounded-full bg-espresso/90 text-alabaster text-xs font-semibold opacity-0 group-hover:opacity-100 translate-y-2 group-hover:translate-y-0 transition-all">
+                      Quick View
+                    </button>
+                  </div>
+                  <div class="p-6 space-y-2.5">
+                    <div class="flex items-center justify-between text-xs text-stonewarm">
+                      <span class="text-gold-dark font-semibold">&#9733; ${p.rating} <span class="text-stonewarm font-normal">(${p.reviewCount})</span></span>
+                      <span>${p.skinTypes.slice(0, 2).join(' &bull; ')}</span>
+                    </div>
+                    <a href="product.html?id=${p.id}" class="font-serif text-2xl font-semibold text-espresso hover:text-gold-dark transition leading-snug block">
+                      ${p.name}
+                    </a>
+                    <p class="text-xs text-stonewarm leading-relaxed line-clamp-2">${p.shortDesc}</p>
+                    <div class="flex flex-wrap gap-1.5 pt-1">
+                      ${p.keyActives.slice(0, 3).map((a) => `<span class="px-2.5 py-0.5 rounded-full bg-sand text-[10px] font-medium text-espresso">${a}</span>`).join('')}
+                    </div>
+                  </div>
+                </div>
+                <div class="px-6 pb-6 pt-3 border-t border-espresso/5 flex items-center justify-between gap-3">
+                  <div>
+                    <span class="text-lg font-bold text-espresso">$${p.price}</span>
+                    ${p.compareAtPrice ? `<span class="text-xs text-stonewarm line-through ml-1.5">$${p.compareAtPrice}</span>` : ''}
+                    <span class="block text-[11px] text-stonewarm">${defaultSize.label}</span>
+                  </div>
+                  <button onclick="window.ISHCart.addToCart('${p.id}', '${defaultSize.label}', 1, true)" class="px-5 py-2.5 rounded-full bg-espresso text-alabaster text-xs font-semibold hover:bg-gold transition-colors">
+                    Add to Bag
+                  </button>
+                </div>
+              </article>
+            `;
+          })
+          .join('');
+      }
+
+      pills.forEach((pill) => {
+        pill.addEventListener('click', () => {
+          activeCat = pill.dataset.cat;
+          updatePills();
+          renderProducts();
+        });
+      });
+
+      searchInput.addEventListener('input', (e) => {
+        searchQuery = e.target.value;
+        renderProducts();
+      });
+
+      sortSelect.addEventListener('change', (e) => {
+        sortMode = e.target.value;
+        renderProducts();
+      });
+
+      updatePills();
+      renderProducts();
+    });
+  </script>
+</body>
+</html>
